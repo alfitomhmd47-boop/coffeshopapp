@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "377748884623",
+    "project_id": "projectaku-d762b",
+    "storage_bucket": "projectaku-d762b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377748884623:android:03e43f0354c811961974fa",
+        "android_client_info": {
+          "package_name": "com.example.cafeorderapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaZxJ5VUK3rj2IAb3SoKaw-i-hSbyY2gA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377748884623:android:2d3528d06fe822fd1974fa",
+        "android_client_info": {
+          "package_name": "com.example.coffeshopapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaZxJ5VUK3rj2IAb3SoKaw-i-hSbyY2gA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377748884623:android:4008d5ecc94943aa1974fa",
+        "android_client_info": {
+          "package_name": "com.example.projectaku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaZxJ5VUK3rj2IAb3SoKaw-i-hSbyY2gA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
